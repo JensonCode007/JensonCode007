@@ -71,7 +71,7 @@ Interests:
 ### 🚀 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts"/>
+<img src="https://skillicons.dev/icons?i=java,python,c,js,ts"/>
 </p>
 
 ### ⚙️ Backend
@@ -158,9 +158,9 @@ Secure document storage and management platform.
 
 ### ⚡ bitwise
 
-Developer tools and utility projects.
+Build, Customize And Own Your Terminal.
 
-🔗 https://github.com/JensonCode007/bitwise
+🔗 https://github.com/JensonCode007/TermKit
 
 </td>
 
