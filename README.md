@@ -156,7 +156,7 @@ Secure document storage and management platform.
 <tr>
 <td width="50%">
 
-### ⚡ bitwise
+### ⚡ Termkit
 
 Build, Customize And Own Your Terminal.
 
